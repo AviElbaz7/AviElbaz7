@@ -63,22 +63,27 @@
 ![Grafana](https://img.shields.io/badge/-Grafana-F46800?logo=grafana&logoColor=white&style=for-the-badge)
 
 ---
-
 ## 📈 GitHub Stats
 
 <div align="center">
 
+<table>
+<tr>
+<td>
 <a href="https://github.com/AviElbaz7">
-  <img width="400" src="https://github-readme-stats-sigma-five.vercel.app/api?username=AviElbaz7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&card_width=400" alt="Avi's GitHub stats" />
+  <img width="300" src="https://github-readme-stats-sigma-five.vercel.app/api?username=AviElbaz7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Avi's GitHub stats" />
 </a>
-
+</td>
+<td>
 <a href="https://github.com/AviElbaz7">
-  <img width="400" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AviElbaz7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=jupyter%20notebook&card_width=400" alt="Top Languages" />
+  <img width="300" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AviElbaz7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=jupyter%20notebook" alt="Top Languages" />
 </a>
-
-<br />
-
-<img width="400" src="https://streak-stats.demolab.com/?user=AviElbaz7&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</td>
+<td>
+  <img width="300" src="https://streak-stats.demolab.com/?user=AviElbaz7&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</td>
+</tr>
+</table>
 
 </div>
 
