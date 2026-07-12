@@ -68,8 +68,8 @@
 
 <div align="center">
 
-![Avi's GitHub stats](https://github-readme-stats.vercel.app/api?username=AviElbaz7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AviElbaz7&layout=compact&theme=tokyonight&hide_border=true)
+![Avi's GitHub stats](https://YOUR-INSTANCE.vercel.app/api?username=AviElbaz7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Top Languages](https://YOUR-INSTANCE.vercel.app/api/top-langs/?username=AviElbaz7&layout=compact&theme=tokyonight&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=AviElbaz7&theme=tokyonight&hide_border=true)
 
