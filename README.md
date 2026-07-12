@@ -68,11 +68,15 @@
 
 <div align="center">
 
-[![Avi's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=AviElbaz7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)](https://github.com/AviElbaz7)
+<a href="https://github.com/AviElbaz7">
+  <img width="400" src="https://github-readme-stats-sigma-five.vercel.app/api?username=AviElbaz7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&card_width=400" alt="Avi's GitHub stats" />
+</a>
 
-[![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AviElbaz7&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/AviElbaz7)
+<a href="https://github.com/AviElbaz7">
+  <img width="400" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AviElbaz7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=jupyter%20notebook&card_width=400" alt="Top Languages" />
+</a>
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=AviElbaz7&theme=tokyonight&hide_border=true)
+<img width="400" src="https://streak-stats.demolab.com/?user=AviElbaz7&theme=tokyonight&hide_border=true&card_width=400" alt="GitHub Streak" />
 
 </div>
 
