@@ -76,7 +76,9 @@
   <img width="400" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AviElbaz7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=jupyter%20notebook&card_width=400" alt="Top Languages" />
 </a>
 
-<img width="400" src="https://streak-stats.demolab.com/?user=AviElbaz7&theme=tokyonight&hide_border=true&card_width=400" alt="GitHub Streak" />
+<br />
+
+<img width="400" src="https://streak-stats.demolab.com/?user=AviElbaz7&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
