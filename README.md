@@ -18,11 +18,11 @@
 
 ## 🚀 What I Work On
 
-- 🔌 **MCP Gateway & Registry** — deployed an open-source MCP Gateway (React UI, Nginx + FastAPI, OIDC/OAuth2, RBAC) as the central agent registry, onboarding **30+ MCP servers** with FAISS semantic discovery and YARA/LLM security gating.
-- ⚡ **Reactive A2A Orchestration** — built an asyncio reactive DAG coordinator that fires each node the moment its parents complete, bypassing superstep barriers for a **20–30% reduction** in configuration time.
-- 🔗 **LLM I/O Aggregation** — engineered a layer that reconciles mismatched agent outputs into schema-conformant inputs, resolving **~90%** of input-mismatch failures in multi-agent convergence flows.
-- 📊 **Agent Observability** — end-to-end pipeline with RabbitMQ, Logstash, Elasticsearch, and Grafana for per-step visibility into LLM calls, MCP tools, A2A interactions, and token costs — cutting MTTR by **~60%**.
-- 🌊 **Real-Time ETL at Scale** — architected pipelines using AWS Kinesis, Lambda, Glue, and PySpark, processing **millions of events daily** for live analytics and ML inference.
+- 🔌 **MCP Gateway & Registry** - deployed an open-source MCP Gateway (React UI, Nginx + FastAPI, OIDC/OAuth2, RBAC) as the central agent registry, onboarding **30+ MCP servers** with FAISS semantic discovery and YARA/LLM security gating.
+- ⚡ **Reactive A2A Orchestration** - built an asyncio reactive DAG coordinator that fires each node the moment its parents complete, bypassing superstep barriers for a **20–30% reduction** in configuration time.
+- 🔗 **LLM I/O Aggregation** - engineered a layer that reconciles mismatched agent outputs into schema-conformant inputs, resolving **~90%** of input-mismatch failures in multi-agent convergence flows.
+- 📊 **Agent Observability** - end-to-end pipeline with RabbitMQ, Logstash, Elasticsearch, and Grafana for per-step visibility into LLM calls, MCP tools, A2A interactions, and token costs - cutting MTTR by **~60%**.
+- 🌊 **Real-Time ETL at Scale** - architected pipelines using AWS Kinesis, Lambda, Glue, and PySpark, processing **millions of events daily** for live analytics and ML inference.
 
 ---
 
