@@ -68,7 +68,7 @@
 
 <div align="center">
 
-![Avi's GitHub stats](https://YOUR-INSTANCE.vercel.app/api?username=AviElbaz7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+[![GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=AviElbaz7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)](https://github.com/AviElbaz7)
 ![Top Languages](https://YOUR-INSTANCE.vercel.app/api/top-langs/?username=AviElbaz7&layout=compact&theme=tokyonight&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=AviElbaz7&theme=tokyonight&hide_border=true)
