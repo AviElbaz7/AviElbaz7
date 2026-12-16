@@ -8,7 +8,7 @@
 
 ## About Me
 
-- 🧠 **GenAI Engineer** with **2+ years of experience** specializing in core agentic infrastructure and multi-agent (A2A) orchestration.
+- 🧠 **GenAI Engineer** with **3+ years of experience** specializing in core agentic infrastructure and multi-agent (A2A) orchestration.
 - 🏗️ I build **secure agent environments**, **scalable data pipelines**, and the **orchestration layers** that power autonomous systems.
 - 💼 R&D Software Engineer (GenAI & Algorithms) **@ Amdocs**.
 - 🎓 B.Sc. Data Science & Engineering, **Ben-Gurion University** (GPA 88).
