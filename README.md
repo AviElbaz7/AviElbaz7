@@ -5,13 +5,18 @@
 </picture>
 </p>
 
-AI agents are easy to demo and hard to operate. They wait on each other, pass along inputs that don't fit, and fail without telling you why. I work on the layer that fixes that, as a GenAI engineer at Amdocs in Israel.
+An AI agent that works in a demo still needs a lot around it before people can rely on it: safe access to tools, a point where a person can step in, and a record of what it did and why. When several agents work together, they need coordination too.
+
+I build that part, as a GenAI engineer at Amdocs in Israel.
 
 Reach me on [LinkedIn](https://www.linkedin.com/in/avielbbaz) or at [avielbbaz@gmail.com](mailto:avielbbaz@gmail.com)
 
 ## What I work on
 
-- **Orchestration.** Getting several agents to work together quickly and reliably.
+- **Agent harness.** The layer around the model. I keep domain knowledge separate from agent code, so each can change on its own.
+- **Delegation.** Letting agents hand work to coding agents in the IDE, and to each other over A2A.
+- **Human in the loop.** Deciding when an agent can carry on alone and when a person should step in.
+- **Orchestration.** Running agents in parallel when they're independent, and coordinating them when they're not.
 - **Tool access.** Connecting agents to tools and services securely, with MCP.
 - **Observability.** Showing what each agent did, so problems get found and fixed sooner.
 - **Data pipelines.** Real-time processing that feeds analytics and ML.
